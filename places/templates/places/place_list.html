@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Philippines Place Explorer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #adcdec;
+        }
+        h1 {
+            color: #222;
+        }
+        form {
+            margin-bottom: 30px;
+        }
+        input[type="text"] {
+            padding: 10px;
+            width: 320px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 16px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .place-card {
+            background: white;
+            padding: 18px;
+            margin-bottom: 16px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .place-card a {
+            text-decoration: none;
+            color: #0077cc;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .meta {
+            color: #666;
+            margin-top: 8px;
+        }
+        .desc {
+            margin-top: 10px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Philippines Place Explorer</h1>
+
+    <form method="get">
+        <input type="text" name="q" placeholder="Search for a place..." value="{{ query }}">
+        <button type="submit">Search</button>
+    </form>
+
+    {% for place in places %}
+        <div class="place-card">
+            <a href="{% url 'place_detail' place.id %}">{{ place.name }}</a>
+            <div class="meta">
+                {{ place.province }}, {{ place.region }} | {{ place.get_category_display }}
+            </div>
+            <div class="desc">
+                {{ place.description|truncatechars:140 }}
+            </div>
+        </div>
+    {% empty %}
+        <p>No places found.</p>
+    {% endfor %}
+</body>
+</html>

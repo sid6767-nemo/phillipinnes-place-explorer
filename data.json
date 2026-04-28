@@ -1,0 +1,225 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$oblzREAo56TMnmPgpyCCNA$Xo68bKFWzLykQoCeU0Zo5FUefev6jftLdSUjyHO4s0k=",
+    "last_login": "2026-04-13T14:08:02.818Z",
+    "is_superuser": true,
+    "username": "sid6767",
+    "first_name": "",
+    "last_name": "",
+    "email": "siddism1901@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-04-13T13:02:48.917Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "yixenbi5e0bk1jfe5fcbwz5nnmosl2ge",
+  "fields": {
+    "session_data": ".eJxVjEEOgkAMRe8yazPpAIXq0j1nIJ22CGpmEgZWxrsrCQvd_vfef7mBt3UatmLLMKu7uOBOv1tkeVjagd453bKXnNZljn5X_EGL77Pa83q4fwcTl-lbj21NCkRVQAjNmRCIASCioagIszBGs5EkAnRtE00aU6zqsSPSNrj3B9ltOCY:1wCHxK:Ru1soq0uE1Z_Vc5t3cW0nkRb1bsAfai2aeWwlCP7JD4",
+    "expire_date": "2026-04-27T14:08:02.824Z"
+  }
+},
+{
+  "model": "places.place",
+  "pk": 1,
+  "fields": {
+    "name": "Cebu City",
+    "province": "Cebu",
+    "region": "Central Visayas",
+    "description": "Cebu City is one of the oldest cities in the Philippines and is known for history, food, and access to nearby islands.",
+    "category": "city",
+    "best_time_to_visit": "December to May"
+  }
+},
+{
+  "model": "places.place",
+  "pk": 2,
+  "fields": {
+    "name": "Moalboal",
+    "province": "Cebu",
+    "region": "Central Visayas",
+    "description": "Moalboal is famous for sardine runs, diving, and relaxed coastal life.",
+    "category": "diving",
+    "best_time_to_visit": "November to May"
+  }
+},
+{
+  "model": "places.place",
+  "pk": 3,
+  "fields": {
+    "name": "Siquijor",
+    "province": "Siquijor",
+    "region": "Central Visayas",
+    "description": "Siquijor is known for waterfalls, beaches, snorkeling, and a quiet island atmosphere.",
+    "category": "island",
+    "best_time_to_visit": "November to May"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 1,
+  "fields": {
+    "place": 1,
+    "image": "place_photos/cebu-city-landmarks-1024x1024.jpg",
+    "caption": "Cebu city landscape"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 2,
+  "fields": {
+    "place": 1,
+    "image": "place_photos/25fa7fdf-4bb7-4b27-bac7-472be999adfe.jpg",
+    "caption": "Cebu city statue"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 3,
+  "fields": {
+    "place": 1,
+    "image": "place_photos/Sonnenuntergang-ueber-Cebu-City-.jpg",
+    "caption": "Cebu city sky line"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 4,
+  "fields": {
+    "place": 1,
+    "image": "place_photos/8.-Cebu-City-Historical-Landmarks-1920x1080-1.jpg",
+    "caption": "Cebu city heritage"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 5,
+  "fields": {
+    "place": 2,
+    "image": "place_photos/bus-cebu-to-moalboal__teaser.webp",
+    "caption": "moalboal cliff diving"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 6,
+  "fields": {
+    "place": 2,
+    "image": "place_photos/Moalboal-Itinerary-The-Best-Things-To-Do-In-Moaboal-Philippines-11.webp",
+    "caption": "moalboal activities"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 7,
+  "fields": {
+    "place": 2,
+    "image": "place_photos/moalboal-sardine-run-700-6.jpg",
+    "caption": "moalboal sardine run"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 8,
+  "fields": {
+    "place": 2,
+    "image": "place_photos/rpb6l4adwa0en6tr5cwj.jpg",
+    "caption": "moalboal coast line"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 9,
+  "fields": {
+    "place": 3,
+    "image": "place_photos/Siquijor-Island-cover-1024x768.jpg",
+    "caption": "Siquijor coastline"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 10,
+  "fields": {
+    "place": 3,
+    "image": "place_photos/Salagdoong-Beach-Resort-Siquijor-Philippines-1104x621.jpg",
+    "caption": "Secret lagoon"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 11,
+  "fields": {
+    "place": 3,
+    "image": "place_photos/dbbeab71b193c0cd586559581f691a33.jpg",
+    "caption": "Waterfalls"
+  }
+},
+{
+  "model": "places.placephoto",
+  "pk": 12,
+  "fields": {
+    "place": 3,
+    "image": "place_photos/OIP.jpg",
+    "caption": "Cantabon cave"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-04-13T14:19:23.800Z",
+    "user": [
+      "sid6767"
+    ],
+    "content_type": [
+      "places",
+      "place"
+    ],
+    "object_id": "1",
+    "object_repr": "Cebu City",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Cebu City Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Cebu City Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Cebu City Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Cebu City Photo\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-04-13T16:46:25.823Z",
+    "user": [
+      "sid6767"
+    ],
+    "content_type": [
+      "places",
+      "place"
+    ],
+    "object_id": "2",
+    "object_repr": "Moalboal",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Moalboal Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Moalboal Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Moalboal Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Moalboal Photo\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-04-13T16:50:57.554Z",
+    "user": [
+      "sid6767"
+    ],
+    "content_type": [
+      "places",
+      "place"
+    ],
+    "object_id": "3",
+    "object_repr": "Siquijor",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Siquijor Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Siquijor Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Siquijor Photo\"}}, {\"added\": {\"name\": \"place photo\", \"object\": \"Siquijor Photo\"}}]"
+  }
+}
+]
